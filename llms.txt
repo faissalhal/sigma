@@ -1,0 +1,35 @@
+# SIGMA ICC – Bureau d'études techniques (BET) à Marrakech
+
+> SIGMA ICC SARL est un bureau d'études techniques pluridisciplinaire créé en 2022, basé à Guéliz, Marrakech (Maroc). Il conçoit et suit les études de structure béton armé, d'électricité (CFO/CFA, KNX), de climatisation, ventilation et plomberie (CVC, VMC), de sécurité incendie (SSI, désenfumage), d'efficacité énergétique (RTCM), de VRD et de BIM, pour des villas, riads, hôtels, immeubles, commerces et bâtiments industriels partout au Maroc.
+
+Site en français (langue principale), en anglais (/en/) et en arabe (/ar/). Contact : sigma.icc@gmail.com, +212 6 61 05 74 55, +212 6 20 89 76 60.
+
+## Pages clés
+- [Accueil](https://sigma-icc.ma/): présentation du bureau d'études
+- [Services](https://sigma-icc.ma/services.html): toutes les études proposées
+- [Étude structure béton armé](https://sigma-icc.ma/service-STRUCTURE.html)
+- [Étude électrique CFO / CFA](https://sigma-icc.ma/service-CFA.html)
+- [Étude CVC, VMC, plomberie et désenfumage](https://sigma-icc.ma/service-FD.html)
+- [Étude thermique RTCM et énergie](https://sigma-icc.ma/service-EGT.html)
+- [Sécurité incendie et coordination SSI](https://sigma-icc.ma/service-CSSI.html)
+- [Étude VRD](https://sigma-icc.ma/service-VRD.html)
+- [BIM](https://sigma-icc.ma/service-BIM.html)
+- [Outil de chiffrage des travaux](https://sigma-icc.ma/chiffrage.html): estimation au m² et devis détaillé (prix indicatifs)
+- [Qui sommes-nous](https://sigma-icc.ma/about.html)
+- [Projets réalisés](https://sigma-icc.ma/projects.html)
+- [FAQ](https://sigma-icc.ma/faq.html)
+- [Contact](https://sigma-icc.ma/contact.html)
+- [Mentions légales et confidentialité](https://sigma-icc.ma/mentions-legales.html)
+
+## Conseils (articles)
+- [Tous les conseils](https://sigma-icc.ma/conseils.html): guides pratiques sur la construction au Maroc (structure, électricité, plomberie, CVC, incendie, thermique, VRD, réglementation, achat et expertise)
+- [Prix de construction d'une villa à Marrakech](https://sigma-icc.ma/conseil-prix-construction-villa-marrakech.html)
+- [Rôle d'un bureau d'études techniques](https://sigma-icc.ma/conseil-role-bureau-etudes-techniques.html)
+- [Prix d'un bureau d'études techniques au Maroc](https://sigma-icc.ma/conseil-prix-bureau-etudes-techniques-maroc.html)
+
+## Méthode
+La plupart des articles citent leurs sources (textes réglementaires marocains, normes, fabricants) en bas de page et indiquent leur date. Les prix donnés sont des ordres de grandeur, pas des devis.
+
+## Other languages
+- [English](https://sigma-icc.ma/en/)
+- [العربية](https://sigma-icc.ma/ar/)

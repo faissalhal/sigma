@@ -648,7 +648,7 @@ def build():
         h = re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="og:image" content="{DOMAIN}/{a["img"]}">', h, count=1)
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "Article", "headline": a["title"], "description": a["desc"], "datePublished": DATE, "dateModified": DATE, "inLanguage": "fr",
-             "author": {"@type": "Organization", "name": "SIGMA ICC"},
+             "author": {"@type": "Organization", "name": "SIGMA ICC", "url": f"{DOMAIN}/about.html"},
              "publisher": {"@type": "Organization", "name": "SIGMA ICC", "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/images/logo-sigma.svg"}},
              "image": f"{DOMAIN}/{a['img']}", "mainEntityOfPage": url},
             {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in a["faq"]]}]}

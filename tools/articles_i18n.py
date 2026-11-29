@@ -210,7 +210,7 @@ def construire(lang):
                 f'<section><div class="conteneur article-grille"><article class="contenu article">\n  {meta}\n{body}{faq}\n  {cta}\n  {src}\n</article>{aside}</div></section>')
         url = f"{DOMAIN}/{lang}/{s}.html"
         g = [{"@type": "Article", "headline": t["title"], "description": t["desc"], "datePublished": a["date"], "dateModified": A.DATE, "inLanguage": lang,
-              "author": {"@type": "Organization", "name": "SIGMA ICC"},
+              "author": {"@type": "Organization", "name": "SIGMA ICC", "url": f"{DOMAIN}/{lang}/about.html"},
               "publisher": {"@type": "Organization", "name": "SIGMA ICC", "logo": {"@type": "ImageObject", "url": f"{DOMAIN}/images/logo-sigma.svg"}},
               "image": f"{DOMAIN}/{a['img']}", "mainEntityOfPage": url}]
         if t["faq"]:
