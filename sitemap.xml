@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://sigma-icc.ma/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
-  <url><loc>https://sigma-icc.ma/services.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/services.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/service-STRUCTURE.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/service-VRD.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/service-EGT.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -9,11 +9,11 @@
   <url><loc>https://sigma-icc.ma/service-CFA.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/service-CSSI.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/service-BIM.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/projects.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/about.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/faq.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/contact.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/mentions-legales.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/projects.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/about.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/faq.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/contact.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/mentions-legales.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/chiffrage.html</loc><lastmod>2026-11-29</lastmod><priority>0.9</priority></url>
   <url><loc>https://sigma-icc.ma/conseil-prix-construction-villa-marrakech.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/conseil-role-bureau-etudes-techniques.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -159,7 +159,7 @@
   <url><loc>https://sigma-icc.ma/conseils-achat.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://sigma-icc.ma/conseils-reglementation.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://sigma-icc.ma/conseils-expertise.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sigma-icc.ma/conseils.html</loc><lastmod>2026-11-16</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/conseils.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/en/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
   <url><loc>https://sigma-icc.ma/en/services.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/en/service-STRUCTURE.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -169,11 +169,11 @@
   <url><loc>https://sigma-icc.ma/en/service-CFA.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/en/service-CSSI.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/en/service-BIM.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/en/projects.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/en/about.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/en/faq.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/en/contact.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/en/mentions-legales.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/en/projects.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/en/about.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/en/faq.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/en/contact.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/en/mentions-legales.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/ar/</loc><lastmod>2026-11-29</lastmod><priority>1.0</priority></url>
   <url><loc>https://sigma-icc.ma/ar/services.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/ar/service-STRUCTURE.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
@@ -183,12 +183,12 @@
   <url><loc>https://sigma-icc.ma/ar/service-CFA.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/ar/service-CSSI.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://sigma-icc.ma/ar/service-BIM.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/projects.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/about.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/faq.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/contact.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/mentions-legales.html</loc><lastmod>2026-11-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://sigma-icc.ma/en/conseils.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/projects.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/about.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/faq.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/contact.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/mentions-legales.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sigma-icc.ma/en/conseils.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseils-achat.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseils-expertise.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseils-structure.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
@@ -205,8 +205,8 @@
   <url><loc>https://sigma-icc.ma/en/conseil-reglement-parasismique-rps-2011-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-prix-construction-m2-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-dosage-beton-fondation-dalle.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/en/conseil-prix-piscine-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/en/conseil-fissures-maison-causes-gravite.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/en/conseil-prix-piscine-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/en/conseil-fissures-maison-causes-gravite.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-surelevation-ajouter-etage-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-etancheite-toiture-terrasse-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-climatisation-puissance-btu-m2.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
@@ -254,7 +254,7 @@
   <url><loc>https://sigma-icc.ma/en/conseil-puissance-compteur-bilan-electrique-villa.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-chute-de-tension-longueur-cable.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-electricite-piscine-securite.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/en/conseil-borne-recharge-voiture-electrique-maison.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/en/conseil-borne-recharge-voiture-electrique-maison.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-panneaux-solaires-autoconsommation-loi-82-21.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-couleur-fils-electriques-norme.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-disjoncteur-qui-saute-causes.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
@@ -297,7 +297,7 @@
   <url><loc>https://sigma-icc.ma/en/conseil-audit-energetique-batiment.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-type-fondation-semelle-radier.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-semelle-isolee-filante-dimension.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/en/conseil-longrines-role-dimension.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/en/conseil-longrines-role-dimension.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-chainage-horizontal-vertical.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-poteau-section-minimale-rps.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-plancher-hourdis-ou-dalle-pleine.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
@@ -305,7 +305,7 @@
   <url><loc>https://sigma-icc.ma/en/conseil-enrobage-armatures-beton.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-controle-ferraillage-avant-coulage.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-cure-beton-chaleur-marrakech.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/en/conseil-delai-decoffrage-dalle-poteaux.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/en/conseil-delai-decoffrage-dalle-poteaux.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-supprimer-mur-porteur-ouverture.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-joint-de-dilatation-batiment.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-mur-de-soutenement-calcul.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
@@ -313,7 +313,7 @@
   <url><loc>https://sigma-icc.ma/en/conseil-acier-ha-fe500-diametres.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-classe-beton-b25-c25-30.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-reprise-en-sous-oeuvre-fondations.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/en/conseil-sous-sol-cuvelage-infiltrations.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/en/conseil-sous-sol-cuvelage-infiltrations.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-vrd-lotissement-etapes.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-assainissement-unitaire-separatif.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-branchement-eau-electricite-radeema.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
@@ -333,149 +333,149 @@
   <url><loc>https://sigma-icc.ma/en/conseil-role-bureau-etudes-techniques.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-prix-construction-villa-marrakech.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/en/conseil-norme-electrique-nf-c-15-100-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseils.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseils-achat.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseils.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseils-achat.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseils-expertise.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseils-structure.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseils-electricite.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseils-plomberie.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseils-cvc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseils-electricite.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseils-plomberie.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseils-cvc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseils-thermique.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseils-incendie.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseils-vrd.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseils-incendie.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseils-vrd.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseils-reglementation.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-permis-de-construire-maroc-rokhas.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-etude-de-sol-maroc-prix.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-etude-de-sol-maroc-prix.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-prix-bureau-etudes-techniques-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-reglement-parasismique-rps-2011-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-prix-construction-m2-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-dosage-beton-fondation-dalle.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-prix-piscine-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-fissures-maison-causes-gravite.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-surelevation-ajouter-etage-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-prix-piscine-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-fissures-maison-causes-gravite.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-surelevation-ajouter-etage-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-etancheite-toiture-terrasse-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-climatisation-puissance-btu-m2.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-isolation-thermique-rtcm-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-isolation-thermique-rtcm-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-expertise-avant-achat-maison-checklist.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-verifier-structure-maison-avant-achat.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-verifier-electricite-maison-ancienne.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-verifier-plomberie-humidite-avant-achat.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-acheter-riad-a-renover-marrakech.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-verifier-electricite-maison-ancienne.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-verifier-plomberie-humidite-avant-achat.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-acheter-riad-a-renover-marrakech.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-reception-appartement-neuf-vefa-reserves.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-acheter-terrain-a-batir-verifications.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-renovation-maison-ancienne-par-ou-commencer.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-acheter-terrain-a-batir-verifications.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-renovation-maison-ancienne-par-ou-commencer.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-prix-expertise-batiment-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-maison-construite-sans-permis-risques.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-titre-foncier-conformite-construction.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-renovation-electrique-complete-cout.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-maison-construite-sans-permis-risques.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-titre-foncier-conformite-construction.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-renovation-electrique-complete-cout.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-split-gainable-vrv-choisir.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-vmc-simple-double-flux-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-chauffage-maison-marrakech-pac.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-plancher-chauffant-rafraichissant.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-entretien-climatisation-frequence.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-bruit-climatiseur-unite-exterieure.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-climatisation-riad-patio.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-evacuation-condensats-climatisation.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-prix-climatisation-villa-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-humidite-condensation-moisissures-maison.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-desenfumage-parking-immeuble.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-plancher-chauffant-rafraichissant.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-entretien-climatisation-frequence.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-bruit-climatiseur-unite-exterieure.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-climatisation-riad-patio.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-evacuation-condensats-climatisation.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-prix-climatisation-villa-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-humidite-condensation-moisissures-maison.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-desenfumage-parking-immeuble.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-hotte-cuisine-extraction-restaurant.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-combien-prises-par-circuit.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-circuits-specialises-nf-c-15-100.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-four-plaque-cuisson-cable-disjoncteur.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-disjoncteur-ou-differentiel-difference.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-differentiel-30ma-type-ac-a-f.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-nombre-interrupteurs-differentiels-maison.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-section-cable-calibre-disjoncteur.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-circuits-specialises-nf-c-15-100.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-four-plaque-cuisson-cable-disjoncteur.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-disjoncteur-ou-differentiel-difference.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-differentiel-30ma-type-ac-a-f.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-nombre-interrupteurs-differentiels-maison.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-section-cable-calibre-disjoncteur.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-mise-a-la-terre-maison-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-liaison-equipotentielle-principale-lep.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-liaison-equipotentielle-supplementaire-les-salle-de-bain.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-volumes-salle-de-bain-electricite.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-tableau-electrique-gtl-maison.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-liaison-equipotentielle-principale-lep.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-liaison-equipotentielle-supplementaire-les-salle-de-bain.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-volumes-salle-de-bain-electricite.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-tableau-electrique-gtl-maison.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-nombre-prises-par-piece.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-electricite-cuisine-normes.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-parafoudre-obligatoire-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-monophase-ou-triphase-villa.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-puissance-compteur-bilan-electrique-villa.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-monophase-ou-triphase-villa.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-puissance-compteur-bilan-electrique-villa.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-chute-de-tension-longueur-cable.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-electricite-piscine-securite.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-borne-recharge-voiture-electrique-maison.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-panneaux-solaires-autoconsommation-loi-82-21.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-couleur-fils-electriques-norme.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-disjoncteur-qui-saute-causes.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-prix-installation-electrique-villa-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-prix-installation-electrique-villa-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-reseau-rj45-courant-faible-villa.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-groupe-electrogene-inverseur-villa.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-groupe-electrogene-inverseur-villa.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-diametre-tuyaux-plomberie-maison.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-per-multicouche-cuivre-choisir.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-pente-evacuation-eaux-usees.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-pente-evacuation-eaux-usees.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-ventilation-primaire-colonne-chute.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-chauffe-eau-solaire-maroc-dimensionnement.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-surpresseur-pression-eau-maison.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-coup-de-belier-solution.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-fosse-septique-dimension-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-detecter-fuite-eau-cachee.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-detecter-fuite-eau-cachee.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-calcaire-adoucisseur-marrakech.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-recuperation-eau-de-pluie-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-recuperation-eau-de-pluie-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-douche-italienne-etancheite-pente.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-reservoir-eau-citerne-maison.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-prix-plomberie-villa-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-reservoir-eau-citerne-maison.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-prix-plomberie-villa-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-permis-habiter-conformite-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-bureau-de-controle-role-obligatoire.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-bureau-de-controle-role-obligatoire.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-garantie-decennale-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-reception-travaux-reserves.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-reception-travaux-reserves.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-contrat-entreprise-construction-clauses.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-plans-de-recolement-dos.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-suivi-de-chantier-bet-visites.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-autorisation-travaux-renovation-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-cahier-des-charges-cps-construction.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-autorisation-travaux-renovation-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-cahier-des-charges-cps-construction.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-loi-architecte-obligatoire-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-maison-d-hotes-normes-classement.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-bim-avantages-projet.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-pont-thermique-solutions.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-double-vitrage-chaleur-maroc.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-orientation-maison-climat-chaud.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-bim-avantages-projet.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-pont-thermique-solutions.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-double-vitrage-chaleur-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-orientation-maison-climat-chaud.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-isolant-toiture-terrasse-choix.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-brique-isolante-monomur-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-protection-solaire-brise-soleil.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-facture-electricite-reduire-villa.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-audit-energetique-batiment.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-audit-energetique-batiment.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-type-fondation-semelle-radier.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-semelle-isolee-filante-dimension.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-semelle-isolee-filante-dimension.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-longrines-role-dimension.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-chainage-horizontal-vertical.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-poteau-section-minimale-rps.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-plancher-hourdis-ou-dalle-pleine.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-poutre-portee-retombee.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-poteau-section-minimale-rps.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-plancher-hourdis-ou-dalle-pleine.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-poutre-portee-retombee.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-enrobage-armatures-beton.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-controle-ferraillage-avant-coulage.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-controle-ferraillage-avant-coulage.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-cure-beton-chaleur-marrakech.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-delai-decoffrage-dalle-poteaux.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-supprimer-mur-porteur-ouverture.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-delai-decoffrage-dalle-poteaux.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-supprimer-mur-porteur-ouverture.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-joint-de-dilatation-batiment.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-mur-de-soutenement-calcul.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-remontees-capillaires-murs.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-acier-ha-fe500-diametres.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-classe-beton-b25-c25-30.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-reprise-en-sous-oeuvre-fondations.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-acier-ha-fe500-diametres.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-classe-beton-b25-c25-30.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-reprise-en-sous-oeuvre-fondations.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-sous-sol-cuvelage-infiltrations.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-vrd-lotissement-etapes.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-assainissement-unitaire-separatif.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-branchement-eau-electricite-radeema.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-station-de-relevage-eaux-usees.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-station-de-relevage-eaux-usees.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-voirie-chaussee-structure.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-eclairage-public-lotissement.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-drainage-terrain-eaux-pluviales.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-drainage-terrain-eaux-pluviales.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-reseaux-souterrains-tranchee-profondeur.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-securite-incendie-erp-maroc-decret.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-detection-incendie-hotel-riad.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-extincteurs-nombre-type-entretien.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-detection-incendie-hotel-riad.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-extincteurs-nombre-type-entretien.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-desenfumage-naturel-mecanique.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-issues-de-secours-degagements.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-ria-colonne-seche-sprinkler.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-eclairage-securite-baes.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-eclairage-securite-baes.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-ssi-categorie-a-b-c.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-role-bureau-etudes-techniques.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sigma-icc.ma/ar/conseil-prix-construction-villa-marrakech.html</loc><lastmod>2026-11-16</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sigma-icc.ma/ar/conseil-prix-construction-villa-marrakech.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://sigma-icc.ma/ar/conseil-norme-electrique-nf-c-15-100-maroc.html</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
 </urlset>

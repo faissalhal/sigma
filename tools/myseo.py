@@ -1,6 +1,7 @@
 """Passe SEO finale (checklist myseo), idempotente. À lancer après tout autre script : python3 tools/myseo.py
 
-- titres > 65 caractères : on retire « | SIGMA ICC » (title, og:title, twitter:title) ;
+- titres > 65 caractères : on retire « | SIGMA ICC », puis titres courts de tools/titres_courts.py ;
+- icônes de réseaux sociaux sans vraie adresse : retirées ;
 - descriptions > 160 caractères : coupées proprement au dernier mot entier (meta description) ;
 - images sans dimensions : width / height lus dans le fichier ;
 - articles : auteur (organisation) avec son adresse ; organisation : nom légal et date de création ;
@@ -10,6 +11,8 @@
 Usage : python3 tools/myseo.py [--date AAAA-MM-JJ]
 """
 import glob, html, json, os, re, struct, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from titres_courts import TITRES, MOTIFS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://sigma-icc.ma"
@@ -66,6 +69,20 @@ def traiter(rel, h):
         h = h.replace(m.group(0), f"<title>{court}</title>", 1)
         for prop in ('property="og:title"', 'name="twitter:title"'):
             h = h.replace(f'<meta {prop} content="{m.group(1)}">', f'<meta {prop} content="{court}">')
+    # 1 bis. titres courts écrits à la main, puis formules raccourcies
+    m = re.search(r"<title>(.*?)</title>", h, re.S)
+    if m:
+        brut = html.unescape(m.group(1)); neuf = TITRES.get(rel, brut)
+        for motif, rempl in MOTIFS:
+            neuf = re.sub(motif, rempl, neuf)
+        if neuf != brut:
+            e = html.escape(neuf)
+            h = h.replace(m.group(0), f"<title>{e}</title>", 1)
+            h = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{e}">', h, count=1)
+            h = re.sub(r'<meta name="twitter:title" content="[^"]*">', f'<meta name="twitter:title" content="{e}">', h, count=1)
+    # 1 ter. icônes de réseaux sociaux sans adresse réelle (liens vers l'accueil de Facebook, X…) : retirées
+    h = re.sub(r'\s*<span class="reseaux">.*?</span>(?=</span>)', "", h, flags=re.S)
+    h = re.sub(r'\s*<div class="reseaux">.*?</div>', "", h, flags=re.S)
     # 2. descriptions trop longues
     m = re.search(r'<meta name="description" content="([^"]*)">', h)
     if m and len(html.unescape(m.group(1))) > 160:
