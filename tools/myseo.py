@@ -19,7 +19,7 @@ DOMAIN = "https://sigma-icc.ma"
 EXCL = ("constra-main-main/", "projet2/", "plugins/", "tools/")
 SUFFIXE = " | SIGMA ICC"
 DATE = sys.argv[sys.argv.index("--date") + 1] if "--date" in sys.argv else None
-INDEXNOW_KEY = "5f3c9a1e7b2d4e8fa06c1d93b7e25a48"
+INDEXNOW_KEY = "2926edc723ba428aade49fe224a87fcd"
 A_PROPOS = {"": "about.html", "en": "en/about.html", "ar": "ar/about.html"}
 
 
